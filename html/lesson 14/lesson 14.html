@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lesson 14</title>
+</head>
+<body>
+    <p class="bt">bottom right</p>
+    <div class="sb"><b>sidebar</b></div>
+    <div class="overlay"></div>
+    <style>
+        body {
+            height:3000px;
+        }
+        .bt {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            color: white;
+            padding: 2px 6px;
+        }
+        .sb{
+            position:fixed;
+            top:0;
+            right:0;
+            width:100px;
+            height:100%;
+            background-color:darkgreen;
+            color:rgb(223, 223, 223);
+            padding:10px;
+        }
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: -1;
+        }
+    </style>  
+    <div class="overlay">
+        <div class="modal">
+            <h2>Modal Title</h2>
+            <p>This is a modal.</p>
+            <button>Close</button>
+        </div>
+    </div>
+    <style>
+        .overlay{
+            position:fixed;
+            background-color:rgba(168, 168, 168, 0.5);
+            top:0;
+            left:0;
+            right:0;
+            bottom:0;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+        .modal{
+            background-color:white;
+            box-shadow: 0 0px 5px rgba(0, 0, 0, 1);
+            padding:20px 30px;
+            border-radius:8px;
+            min-width:250px;
+        }
+    </style>
+</body>
+</html>

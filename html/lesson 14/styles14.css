@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 3000px;
+    margin:0;
+    font-family:sans-serif;
+}
+.header{
+    top:0;
+    left:0;
+    right:0;
+    border-bottom:1px solid white;
+    padding:20px 20px;
+    box-shadow:0 2px 4px rgba(0,0,0,0.1);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.headerL{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+.profile{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    object-fit:cover;
+}
+.headerL p{
+    margin:0;
+    gap:8px;
+}
+.btn-blue{
+    background-color:rgb(37, 130, 216);
+    color:white;
+    border:none;
+    padding:6px 14px;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:bold;
+}
+.btn-gray{
+    background-color:rgb(216, 216, 216);
+    border:none;
+    padding:6px 14px;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:bold;
+}
+/* two*/
+.discord{
+    display: grid;
+    grid-template-columns: 70px 150px;
+}
+.sideleft-d{
+    width: 70px;
+    background-color: #202225;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 0;
+    gap: 10px;
+}
+.profile-d{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    object-fit:cover;
+}
+.sideleftcc-d{
+    width:150px;
+    display:flex;
+    background-color:#393b3d;
+    color:rgb(138, 138, 138);
+    padding:10px 20px;
+    flex-direction:column;
+}
+.sideleftcc-d-header {
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+.sideleftcc-d-header span {
+  margin: 6px 0;
+  font-size: 14px;
+  cursor: pointer;
+  gap: 10px;
+}
+.sideleftcc-d-header span:hover {
+  color:white;
+}
